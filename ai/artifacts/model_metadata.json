@@ -1,0 +1,25 @@
+{
+  "model_name": "ZERO WASTE LinearRegression demolition waste prototype",
+  "model_version": "1.0.0",
+  "algorithm": "LinearRegression",
+  "selected_candidate": "Linear Regression (BIM mass)",
+  "parameters": {
+    "feature": "BIM_EstimatedMass_t",
+    "coefficient": 0.977704496993176,
+    "intercept": -0.017050828264078888,
+    "fit_intercept": true
+  },
+  "features": [
+    "BIM_EstimatedMass_t"
+  ],
+  "target": "Target_Synthetic_DemolitionWasteMass_t",
+  "unit": "tonnes",
+  "training_rows": 2863,
+  "validation_rows": 613,
+  "refit_rows": 3476,
+  "test_rows": 614,
+  "training_mass_min_t": 0.00157,
+  "training_mass_max_t": 1583.346,
+  "scientific_warning": "Prototype entraîné sur une cible synthétique d’un seul bâtiment BIM; aucune validation sur déchets collectés/pesés ni sur d’autres bâtiments.",
+  "test_used_for_selection_or_tuning": false
+}

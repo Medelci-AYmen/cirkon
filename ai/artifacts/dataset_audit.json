@@ -1,0 +1,527 @@
+{
+  "rows_total": 4090,
+  "missing_cells_total": 0,
+  "full_duplicate_rows_total": 1458,
+  "bim_mass_formula_relative_error_max": 1.3995645878369341e-14,
+  "bim_mass_formula_rows_within_1pct": 4090,
+  "feature_pattern_unique_total": 559,
+  "ifc_building_element_part_rows": 2353,
+  "ifc_building_element_part_share": 0.5753056234718826,
+  "sample_id_overlaps": {
+    "train_validation_shared_sample_ids": 0,
+    "train_test_shared_sample_ids": 0,
+    "validation_test_shared_sample_ids": 0
+  },
+  "feature_pattern_overlaps": {
+    "train_validation_shared_feature_patterns": 145,
+    "train_test_shared_feature_patterns": 144,
+    "validation_test_shared_feature_patterns": 94
+  },
+  "target_bim_mass_ratio_mean": 0.9496677531671347,
+  "target_bim_mass_ratio_min": 0.8512072892938497,
+  "target_bim_mass_ratio_max": 0.9985286905345757,
+  "target_bim_mass_correlation": 0.9999131070366651,
+  "target_target_values": {
+    "0.5": 0.06266,
+    "0.9": 2.229135,
+    "0.95": 6.5219144999999985,
+    "0.99": 48.88716060000015,
+    "1.0": 2784.57858
+  },
+  "rare_categories": [
+    {
+      "split": "test",
+      "feature": "IfcEntity",
+      "modalities": 11,
+      "modalities_below_10": 2,
+      "rows_in_modalities_below_10": 10
+    },
+    {
+      "split": "train",
+      "feature": "IfcEntity",
+      "modalities": 11,
+      "modalities_below_10": 1,
+      "rows_in_modalities_below_10": 7
+    },
+    {
+      "split": "validation",
+      "feature": "IfcEntity",
+      "modalities": 12,
+      "modalities_below_10": 2,
+      "rows_in_modalities_below_10": 2
+    },
+    {
+      "split": "test",
+      "feature": "WasteFraction",
+      "modalities": 7,
+      "modalities_below_10": 2,
+      "rows_in_modalities_below_10": 9
+    },
+    {
+      "split": "train",
+      "feature": "WasteFraction",
+      "modalities": 9,
+      "modalities_below_10": 3,
+      "rows_in_modalities_below_10": 9
+    },
+    {
+      "split": "validation",
+      "feature": "WasteFraction",
+      "modalities": 8,
+      "modalities_below_10": 3,
+      "rows_in_modalities_below_10": 10
+    },
+    {
+      "split": "test",
+      "feature": "EWCCode",
+      "modalities": 5,
+      "modalities_below_10": 1,
+      "rows_in_modalities_below_10": 7
+    },
+    {
+      "split": "train",
+      "feature": "EWCCode",
+      "modalities": 6,
+      "modalities_below_10": 1,
+      "rows_in_modalities_below_10": 1
+    },
+    {
+      "split": "validation",
+      "feature": "EWCCode",
+      "modalities": 6,
+      "modalities_below_10": 2,
+      "rows_in_modalities_below_10": 9
+    },
+    {
+      "split": "test",
+      "feature": "WASTEieObjectClass",
+      "modalities": 10,
+      "modalities_below_10": 2,
+      "rows_in_modalities_below_10": 10
+    },
+    {
+      "split": "train",
+      "feature": "WASTEieObjectClass",
+      "modalities": 10,
+      "modalities_below_10": 1,
+      "rows_in_modalities_below_10": 7
+    },
+    {
+      "split": "validation",
+      "feature": "WASTEieObjectClass",
+      "modalities": 11,
+      "modalities_below_10": 2,
+      "rows_in_modalities_below_10": 2
+    },
+    {
+      "split": "test",
+      "feature": "WASTEieClassCode",
+      "modalities": 9,
+      "modalities_below_10": 3,
+      "rows_in_modalities_below_10": 11
+    },
+    {
+      "split": "train",
+      "feature": "WASTEieClassCode",
+      "modalities": 10,
+      "modalities_below_10": 2,
+      "rows_in_modalities_below_10": 9
+    },
+    {
+      "split": "validation",
+      "feature": "WASTEieClassCode",
+      "modalities": 10,
+      "modalities_below_10": 4,
+      "rows_in_modalities_below_10": 12
+    },
+    {
+      "split": "test",
+      "feature": "ConnectionType",
+      "modalities": 6,
+      "modalities_below_10": 2,
+      "rows_in_modalities_below_10": 9
+    },
+    {
+      "split": "train",
+      "feature": "ConnectionType",
+      "modalities": 8,
+      "modalities_below_10": 3,
+      "rows_in_modalities_below_10": 9
+    },
+    {
+      "split": "validation",
+      "feature": "ConnectionType",
+      "modalities": 6,
+      "modalities_below_10": 2,
+      "rows_in_modalities_below_10": 9
+    },
+    {
+      "split": "test",
+      "feature": "ReusePotential",
+      "modalities": 2,
+      "modalities_below_10": 0,
+      "rows_in_modalities_below_10": 0
+    },
+    {
+      "split": "train",
+      "feature": "ReusePotential",
+      "modalities": 2,
+      "modalities_below_10": 0,
+      "rows_in_modalities_below_10": 0
+    },
+    {
+      "split": "validation",
+      "feature": "ReusePotential",
+      "modalities": 2,
+      "modalities_below_10": 0,
+      "rows_in_modalities_below_10": 0
+    },
+    {
+      "split": "test",
+      "feature": "RecyclingPotential",
+      "modalities": 3,
+      "modalities_below_10": 1,
+      "rows_in_modalities_below_10": 7
+    },
+    {
+      "split": "train",
+      "feature": "RecyclingPotential",
+      "modalities": 3,
+      "modalities_below_10": 0,
+      "rows_in_modalities_below_10": 0
+    },
+    {
+      "split": "validation",
+      "feature": "RecyclingPotential",
+      "modalities": 3,
+      "modalities_below_10": 1,
+      "rows_in_modalities_below_10": 8
+    },
+    {
+      "split": "test",
+      "feature": "CircularPotential",
+      "modalities": 4,
+      "modalities_below_10": 1,
+      "rows_in_modalities_below_10": 2
+    },
+    {
+      "split": "train",
+      "feature": "CircularPotential",
+      "modalities": 6,
+      "modalities_below_10": 3,
+      "rows_in_modalities_below_10": 9
+    },
+    {
+      "split": "validation",
+      "feature": "CircularPotential",
+      "modalities": 5,
+      "modalities_below_10": 2,
+      "rows_in_modalities_below_10": 2
+    }
+  ],
+  "target_ratio_by_material": [
+    {
+      "WasteFraction": "Aluminium",
+      "count": 668,
+      "mean": 0.9414514428832582,
+      "std": 0.02839171355953659,
+      "min": 0.8624886656901724,
+      "max": 0.9875107665805339
+    },
+    {
+      "WasteFraction": "AluminiumGlassWindowProduct",
+      "count": 1,
+      "mean": 0.9639594751702375,
+      "std": NaN,
+      "min": 0.9639594751702375,
+      "max": 0.9639594751702375
+    },
+    {
+      "WasteFraction": "Glass",
+      "count": 49,
+      "mean": 0.9221616028373834,
+      "std": 0.028818114174498696,
+      "min": 0.8512072892938497,
+      "max": 0.9742596810933941
+    },
+    {
+      "WasteFraction": "MixedConstructionProduct",
+      "count": 1,
+      "mean": 0.9691358024691359,
+      "std": NaN,
+      "min": 0.9691358024691359,
+      "max": 0.9691358024691359
+    },
+    {
+      "WasteFraction": "Plastic",
+      "count": 1,
+      "mean": 0.8533526614317539,
+      "std": NaN,
+      "min": 0.8533526614317539,
+      "max": 0.8533526614317539
+    },
+    {
+      "WasteFraction": "ReinforcedConcrete",
+      "count": 1046,
+      "mean": 0.9746928824013387,
+      "std": 0.013126192937513635,
+      "min": 0.9410094776283888,
+      "max": 0.9985286905345757
+    },
+    {
+      "WasteFraction": "ResinScreed",
+      "count": 124,
+      "mean": 0.9593716775604928,
+      "std": 0.020445228080311524,
+      "min": 0.9097769204665201,
+      "max": 0.9981850394654429
+    },
+    {
+      "WasteFraction": "StainlessSteel",
+      "count": 1233,
+      "mean": 0.9409802854688751,
+      "std": 0.02803765379758316,
+      "min": 0.8618143459915703,
+      "max": 0.9873417721518987
+    },
+    {
+      "WasteFraction": "StainlessSteelDrainageProduct",
+      "count": 10,
+      "mean": 0.939169295705352,
+      "std": 0.0256544919645403,
+      "min": 0.8963734371425982,
+      "max": 0.9664360593335548
+    },
+    {
+      "WasteFraction": "Steel",
+      "count": 957,
+      "mean": 0.9395694380146118,
+      "std": 0.029148836976923706,
+      "min": 0.8654550820155916,
+      "max": 0.9887369892807207
+    }
+  ],
+  "train_iqr_limits": {
+    "CalculatedVolume_m3": {
+      "lower_iqr": -0.23659999999999998,
+      "upper_iqr": 0.3954
+    },
+    "Density_kg_m3": {
+      "lower_iqr": -5600.0,
+      "upper_iqr": 16000.0
+    },
+    "BIM_EstimatedMass_t": {
+      "lower_iqr": -0.5861000000000001,
+      "upper_iqr": 0.9852600000000002
+    },
+    "ExpectedServiceLife_years": {
+      "lower_iqr": 37.5,
+      "upper_iqr": 137.5
+    },
+    "IsRecyclable": {
+      "lower_iqr": 1.0,
+      "upper_iqr": 1.0
+    },
+    "Target_Synthetic_DemolitionWasteMass_t": {
+      "lower_iqr": -0.57451,
+      "upper_iqr": 0.9656499999999999
+    }
+  },
+  "numeric_outlier_counts": [
+    {
+      "split": "train",
+      "feature": "CalculatedVolume_m3",
+      "train_iqr_lower": -0.23659999999999998,
+      "train_iqr_upper": 0.3954,
+      "outside_count": 541,
+      "outside_share": 0.18896262661543836
+    },
+    {
+      "split": "validation",
+      "feature": "CalculatedVolume_m3",
+      "train_iqr_lower": -0.23659999999999998,
+      "train_iqr_upper": 0.3954,
+      "outside_count": 121,
+      "outside_share": 0.19738988580750408
+    },
+    {
+      "split": "test",
+      "feature": "CalculatedVolume_m3",
+      "train_iqr_lower": -0.23659999999999998,
+      "train_iqr_upper": 0.3954,
+      "outside_count": 120,
+      "outside_share": 0.19543973941368079
+    },
+    {
+      "split": "train",
+      "feature": "Density_kg_m3",
+      "train_iqr_lower": -5600.0,
+      "train_iqr_upper": 16000.0,
+      "outside_count": 0,
+      "outside_share": 0.0
+    },
+    {
+      "split": "validation",
+      "feature": "Density_kg_m3",
+      "train_iqr_lower": -5600.0,
+      "train_iqr_upper": 16000.0,
+      "outside_count": 0,
+      "outside_share": 0.0
+    },
+    {
+      "split": "test",
+      "feature": "Density_kg_m3",
+      "train_iqr_lower": -5600.0,
+      "train_iqr_upper": 16000.0,
+      "outside_count": 0,
+      "outside_share": 0.0
+    },
+    {
+      "split": "train",
+      "feature": "BIM_EstimatedMass_t",
+      "train_iqr_lower": -0.5861000000000001,
+      "train_iqr_upper": 0.9852600000000002,
+      "outside_count": 548,
+      "outside_share": 0.19140761439049947
+    },
+    {
+      "split": "validation",
+      "feature": "BIM_EstimatedMass_t",
+      "train_iqr_lower": -0.5861000000000001,
+      "train_iqr_upper": 0.9852600000000002,
+      "outside_count": 125,
+      "outside_share": 0.2039151712887439
+    },
+    {
+      "split": "test",
+      "feature": "BIM_EstimatedMass_t",
+      "train_iqr_lower": -0.5861000000000001,
+      "train_iqr_upper": 0.9852600000000002,
+      "outside_count": 123,
+      "outside_share": 0.2003257328990228
+    },
+    {
+      "split": "train",
+      "feature": "ExpectedServiceLife_years",
+      "train_iqr_lower": 37.5,
+      "train_iqr_upper": 137.5,
+      "outside_count": 89,
+      "outside_share": 0.031086273140062872
+    },
+    {
+      "split": "validation",
+      "feature": "ExpectedServiceLife_years",
+      "train_iqr_lower": 37.5,
+      "train_iqr_upper": 137.5,
+      "outside_count": 18,
+      "outside_share": 0.02936378466557912
+    },
+    {
+      "split": "test",
+      "feature": "ExpectedServiceLife_years",
+      "train_iqr_lower": 37.5,
+      "train_iqr_upper": 137.5,
+      "outside_count": 19,
+      "outside_share": 0.030944625407166124
+    },
+    {
+      "split": "train",
+      "feature": "IsRecyclable",
+      "train_iqr_lower": 1.0,
+      "train_iqr_upper": 1.0,
+      "outside_count": 87,
+      "outside_share": 0.030387705204331122
+    },
+    {
+      "split": "validation",
+      "feature": "IsRecyclable",
+      "train_iqr_lower": 1.0,
+      "train_iqr_upper": 1.0,
+      "outside_count": 18,
+      "outside_share": 0.02936378466557912
+    },
+    {
+      "split": "test",
+      "feature": "IsRecyclable",
+      "train_iqr_lower": 1.0,
+      "train_iqr_upper": 1.0,
+      "outside_count": 19,
+      "outside_share": 0.030944625407166124
+    },
+    {
+      "split": "train",
+      "feature": "Target_Synthetic_DemolitionWasteMass_t",
+      "train_iqr_lower": -0.57451,
+      "train_iqr_upper": 0.9656499999999999,
+      "outside_count": 549,
+      "outside_share": 0.19175689835836535
+    },
+    {
+      "split": "validation",
+      "feature": "Target_Synthetic_DemolitionWasteMass_t",
+      "train_iqr_lower": -0.57451,
+      "train_iqr_upper": 0.9656499999999999,
+      "outside_count": 125,
+      "outside_share": 0.2039151712887439
+    },
+    {
+      "split": "test",
+      "feature": "Target_Synthetic_DemolitionWasteMass_t",
+      "train_iqr_lower": -0.57451,
+      "train_iqr_upper": 0.9656499999999999,
+      "outside_count": 123,
+      "outside_share": 0.2003257328990228
+    }
+  ],
+  "numeric_correlations": {
+    "CalculatedVolume_m3": {
+      "CalculatedVolume_m3": 1.0,
+      "Density_kg_m3": -0.0982321521035672,
+      "BIM_EstimatedMass_t": 0.999991473860653,
+      "ExpectedServiceLife_years": 0.11368371473467304,
+      "IsRecyclable": 0.010672944165329719,
+      "Target_Synthetic_DemolitionWasteMass_t": 0.9999039022561228
+    },
+    "Density_kg_m3": {
+      "CalculatedVolume_m3": -0.0982321521035672,
+      "Density_kg_m3": 1.0,
+      "BIM_EstimatedMass_t": -0.09760506499365983,
+      "ExpectedServiceLife_years": -0.07993667452768051,
+      "IsRecyclable": 0.25038875741925165,
+      "Target_Synthetic_DemolitionWasteMass_t": -0.09741324555719237
+    },
+    "BIM_EstimatedMass_t": {
+      "CalculatedVolume_m3": 0.999991473860653,
+      "Density_kg_m3": -0.09760506499365983,
+      "BIM_EstimatedMass_t": 1.0,
+      "ExpectedServiceLife_years": 0.11480657420351441,
+      "IsRecyclable": 0.012574759665055144,
+      "Target_Synthetic_DemolitionWasteMass_t": 0.9999131070366651
+    },
+    "ExpectedServiceLife_years": {
+      "CalculatedVolume_m3": 0.11368371473467304,
+      "Density_kg_m3": -0.07993667452768051,
+      "BIM_EstimatedMass_t": 0.11480657420351441,
+      "ExpectedServiceLife_years": 1.0,
+      "IsRecyclable": 0.6084349105218486,
+      "Target_Synthetic_DemolitionWasteMass_t": 0.11465878973934746
+    },
+    "IsRecyclable": {
+      "CalculatedVolume_m3": 0.010672944165329719,
+      "Density_kg_m3": 0.25038875741925165,
+      "BIM_EstimatedMass_t": 0.012574759665055144,
+      "ExpectedServiceLife_years": 0.6084349105218486,
+      "IsRecyclable": 1.0,
+      "Target_Synthetic_DemolitionWasteMass_t": 0.012622932775975976
+    },
+    "Target_Synthetic_DemolitionWasteMass_t": {
+      "CalculatedVolume_m3": 0.9999039022561228,
+      "Density_kg_m3": -0.09741324555719237,
+      "BIM_EstimatedMass_t": 0.9999131070366651,
+      "ExpectedServiceLife_years": 0.11465878973934746,
+      "IsRecyclable": 0.012622932775975976,
+      "Target_Synthetic_DemolitionWasteMass_t": 1.0
+    }
+  },
+  "no_parent_child_keys": true
+}

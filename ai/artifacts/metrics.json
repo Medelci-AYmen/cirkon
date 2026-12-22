@@ -1,0 +1,204 @@
+{
+  "selected_model": "Baseline: régression linéaire masse BIM",
+  "validation_metrics": {
+    "mae": 0.29409346737660574,
+    "rmse": 2.6363755430287736,
+    "r2": 0.9998083223302501
+  },
+  "test_metrics": {
+    "mae": 0.08126620114176869,
+    "rmse": 1.3992700008489192,
+    "r2": 0.9998696133335032
+  },
+  "validation_comparison": [
+    {
+      "model": "Baseline: régression linéaire masse BIM",
+      "mae": 0.29409346737660574,
+      "rmse": 2.6363755430287736,
+      "r2": 0.9998083223302501
+    },
+    {
+      "model": "Baseline: prédiction = BIM_EstimatedMass_t",
+      "mae": 0.4991832880913537,
+      "rmse": 4.574635472585598,
+      "r2": 0.9994228749048286
+    },
+    {
+      "model": "ExtraTrees baseline",
+      "mae": 2.358629642790121,
+      "rmse": 51.06422335942565,
+      "r2": 0.9280898102378328
+    },
+    {
+      "model": "Configuration 2 — masse BIM + catégories/circularité",
+      "mae": 2.4523356683877693,
+      "rmse": 51.02943972888019,
+      "r2": 0.9281877436009199
+    },
+    {
+      "model": "CatBoost réglage 3",
+      "mae": 2.4560282319545013,
+      "rmse": 50.84231711060582,
+      "r2": 0.9287134424838519
+    },
+    {
+      "model": "CatBoost baseline",
+      "mae": 2.462153256973674,
+      "rmse": 50.88811206554883,
+      "r2": 0.9285849654547587
+    },
+    {
+      "model": "Configuration 3 — volume + densité + catégories/circularité",
+      "mae": 2.4656438847145763,
+      "rmse": 50.83473773631436,
+      "r2": 0.9287346951433924
+    },
+    {
+      "model": "RandomForest baseline",
+      "mae": 2.4692602907528163,
+      "rmse": 51.66522649122393,
+      "r2": 0.9263871473496724
+    },
+    {
+      "model": "RandomForest réglage 1",
+      "mae": 2.4703651103216893,
+      "rmse": 51.68738201500383,
+      "r2": 0.9263239992280775
+    },
+    {
+      "model": "CatBoost réglage 5",
+      "mae": 2.472643943489548,
+      "rmse": 50.97145421340098,
+      "r2": 0.9283508535578088
+    },
+    {
+      "model": "CatBoost réglage 2",
+      "mae": 2.506861794291791,
+      "rmse": 51.29401155876963,
+      "r2": 0.9274411646282722
+    },
+    {
+      "model": "CatBoost réglage 1",
+      "mae": 2.5319629021429773,
+      "rmse": 50.95386869213773,
+      "r2": 0.928400283979415
+    },
+    {
+      "model": "RandomForest réglage 2",
+      "mae": 2.5650647858648044,
+      "rmse": 52.41391631733981,
+      "r2": 0.9242382156568271
+    },
+    {
+      "model": "RandomForest réglage 4",
+      "mae": 2.5840073244801323,
+      "rmse": 52.336723994584126,
+      "r2": 0.9244612068792502
+    },
+    {
+      "model": "CatBoost réglage 4",
+      "mae": 2.6367774413036753,
+      "rmse": 51.82552030181644,
+      "r2": 0.9259296640479399
+    },
+    {
+      "model": "RandomForest réglage 3",
+      "mae": 2.6651427955198623,
+      "rmse": 53.10422534565923,
+      "r2": 0.922229457468498
+    },
+    {
+      "model": "RandomForest réglage 5",
+      "mae": 2.7738406562234816,
+      "rmse": 53.71652396647971,
+      "r2": 0.9204257094211779
+    }
+  ],
+  "feature_configuration_comparison": [
+    {
+      "configuration": "Configuration 2 — masse BIM + catégories/circularité",
+      "mae": 2.4523356683877693,
+      "rmse": 51.02943972888019,
+      "r2": 0.9281877436009199
+    },
+    {
+      "configuration": "Configuration 1 — toutes les variables",
+      "mae": 2.4560282319545013,
+      "rmse": 50.84231711060582,
+      "r2": 0.9287134424838519
+    },
+    {
+      "configuration": "Configuration 3 — volume + densité + catégories/circularité",
+      "mae": 2.4656438847145763,
+      "rmse": 50.83473773631436,
+      "r2": 0.9287346951433924
+    }
+  ],
+  "material_performance": [
+    {
+      "WasteFraction": "ReinforcedConcrete",
+      "count": 157,
+      "mae_t": 0.2918112710154448,
+      "rmse_t": 2.766948105513422,
+      "mean_absolute_relative_error_pct": 3.1957544416360104,
+      "mean_bias_t": -0.2248265426940619,
+      "statistically_sparse_n_lt_10": false
+    },
+    {
+      "WasteFraction": "ResinScreed",
+      "count": 19,
+      "mae_t": 0.05336530459365845,
+      "rmse_t": 0.09033792785835752,
+      "mean_absolute_relative_error_pct": 23.579020021462686,
+      "mean_bias_t": 0.029091827350190114,
+      "statistically_sparse_n_lt_10": false
+    },
+    {
+      "WasteFraction": "StainlessSteelDrainageProduct",
+      "count": 2,
+      "mae_t": 0.03137393058389937,
+      "rmse_t": 0.0315109147008356,
+      "mean_absolute_relative_error_pct": 1.415339803214548,
+      "mean_bias_t": 0.03137393058389937,
+      "statistically_sparse_n_lt_10": true
+    },
+    {
+      "WasteFraction": "Aluminium",
+      "count": 100,
+      "mae_t": 0.009839401977645618,
+      "rmse_t": 0.011064031267439621,
+      "mean_absolute_relative_error_pct": 58.48832598420344,
+      "mean_bias_t": -0.009839401977645618,
+      "statistically_sparse_n_lt_10": false
+    },
+    {
+      "WasteFraction": "Steel",
+      "count": 144,
+      "mae_t": 0.009469921111273,
+      "rmse_t": 0.012064409372237819,
+      "mean_absolute_relative_error_pct": 41.71793335370864,
+      "mean_bias_t": -0.008406593783201506,
+      "statistically_sparse_n_lt_10": false
+    },
+    {
+      "WasteFraction": "Glass",
+      "count": 7,
+      "mae_t": 0.006392923626564961,
+      "rmse_t": 0.008336370181816292,
+      "mean_absolute_relative_error_pct": 3.091627443184337,
+      "mean_bias_t": -0.005487032868894538,
+      "statistically_sparse_n_lt_10": true
+    },
+    {
+      "WasteFraction": "StainlessSteel",
+      "count": 185,
+      "mae_t": 0.003319081081081081,
+      "rmse_t": 0.0035232352300813645,
+      "mean_absolute_relative_error_pct": 100.0,
+      "mean_bias_t": -0.003319081081081081,
+      "statistically_sparse_n_lt_10": false
+    }
+  ],
+  "test_rows": 614,
+  "test_prediction_alignment": "predictions and Sample_ID use the unchanged test.csv row order"
+}

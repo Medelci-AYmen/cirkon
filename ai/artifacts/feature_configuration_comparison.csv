@@ -1,0 +1,4 @@
+﻿configuration,mae,rmse,r2
+Configuration 2 — masse BIM + catégories/circularité,2.4523356683877693,51.02943972888019,0.9281877436009199
+Configuration 1 — toutes les variables,2.4560282319545013,50.84231711060582,0.9287134424838519
+Configuration 3 — volume + densité + catégories/circularité,2.4656438847145763,50.83473773631436,0.9287346951433924

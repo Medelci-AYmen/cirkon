@@ -1,0 +1,9 @@
+﻿scenario,WasteFraction,BIM_EstimatedMass_t,predicted_waste_mass_t,non_negative,outside_training_mass_range
+very_small,Steel,0.001,0.0,True,True
+small,ReinforcedConcrete,0.05,0.03183439658557991,True,False
+medium,Aluminium,1.0,0.9606536687290971,True,False
+same_mass_steel,Steel,1.0,0.9606536687290971,True,False
+same_mass_reinforced_concrete,ReinforcedConcrete,1.0,0.9606536687290971,True,False
+same_mass_glass,Glass,1.0,0.9606536687290971,True,False
+large_train_max,Steel,1583.346,1548.0274536678933,True,False
+very_large_out_of_training_range,ReinforcedConcrete,3166.692,3096.0719581640506,True,True
