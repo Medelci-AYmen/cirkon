@@ -259,7 +259,7 @@ export function Results({
       )}
 
       <p className="text-xs text-muted">
-        {estimate.model.name.replace("ZERO WASTE", "SYMBIOSE")}, version {estimate.model.version}
+        {estimate.model.name.replace("ZERO WASTE", "CIRKON")}, version {estimate.model.version}
       </p>
     </section>
   );

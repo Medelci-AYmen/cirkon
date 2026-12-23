@@ -1,4 +1,4 @@
-"""API de la plateforme ZERO WASTE. Le service IA reste séparé, dans ai/."""
+"""API de la plateforme CIRKON. Le service IA reste séparé, dans ai/."""
 
 from contextlib import asynccontextmanager
 
@@ -36,7 +36,7 @@ async def lifespan(_: FastAPI):
     yield
 
 
-app = FastAPI(title="ZERO WASTE API", version="0.5.0", lifespan=lifespan)
+app = FastAPI(title="CIRKON API", version="0.5.0", lifespan=lifespan)
 app.include_router(auth_router)
 app.include_router(user_router)
 app.include_router(project_router)

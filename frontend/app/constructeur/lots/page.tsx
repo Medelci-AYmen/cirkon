@@ -6,7 +6,7 @@ import { Empty, PageHeader } from "@/app/ui";
 import type { Lot } from "@/lib/lots";
 import { read } from "@/lib/session";
 
-export const metadata: Metadata = { title: "Mes lots | SYMBIOSE" };
+export const metadata: Metadata = { title: "Mes lots | CIRKON" };
 
 async function Lots() {
   const lots = (await read<Lot[]>("/lots/mine")) ?? [];

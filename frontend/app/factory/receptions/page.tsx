@@ -8,7 +8,7 @@ import { type LotRequest, obtained } from "@/lib/lots";
 import { read } from "@/lib/session";
 import { WeighForm } from "./weigh-form";
 
-export const metadata: Metadata = { title: "Réceptions et pesées | SYMBIOSE" };
+export const metadata: Metadata = { title: "Réceptions et pesées | CIRKON" };
 
 const GROUPS: Groups = [
   ["À peser", ["arrive"]],

@@ -4,7 +4,7 @@ import { LoadingText } from "@/app/loading-text";
 import { Negotiations } from "@/app/negotiations";
 import { PageHeader } from "@/app/ui";
 
-export const metadata: Metadata = { title: "Négociations | SYMBIOSE" };
+export const metadata: Metadata = { title: "Négociations | CIRKON" };
 
 export default function NegotiationsPage() {
   return (

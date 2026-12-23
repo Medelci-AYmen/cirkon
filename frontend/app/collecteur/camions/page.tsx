@@ -9,7 +9,7 @@ import { tonnes, type Truck } from "@/lib/lots";
 import { read } from "@/lib/session";
 import { TruckForm } from "./truck-form";
 
-export const metadata: Metadata = { title: "Mes camions | SYMBIOSE" };
+export const metadata: Metadata = { title: "Mes camions | CIRKON" };
 
 async function Trucks() {
   const trucks = (await read<Truck[]>("/trucks")) ?? [];

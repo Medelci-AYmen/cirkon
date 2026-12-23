@@ -38,7 +38,7 @@ export function FinalCall() {
           Rejoignez un écosystème qui transforme les flux de déchets en nouvelles opportunités.
         </p>
         <Link href="/espace" className="btn mt-8 min-h-13 bg-background px-6 text-base text-foreground hover:bg-surface">
-          Découvrir SYMBIOSE
+          Découvrir CIRKON
           <ArrowRight aria-hidden className="size-5" />
         </Link>
       </div>

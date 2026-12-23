@@ -12,7 +12,7 @@ import { type Lot, type Project, PROJECT_STATUS, sumBy, tonnes } from "@/lib/lot
 import { read } from "@/lib/session";
 import { PublishForm, SurplusForm } from "./publish-form";
 
-export const metadata: Metadata = { title: "Chantier | SYMBIOSE" };
+export const metadata: Metadata = { title: "Chantier | CIRKON" };
 
 async function ProjectDetail({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;

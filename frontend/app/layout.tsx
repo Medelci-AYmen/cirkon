@@ -18,9 +18,9 @@ const mono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "SYMBIOSE",
+  title: "CIRKON",
   description:
-    "SYMBIOSE connecte les acteurs du BTP pour anticiper, valoriser et tracer les matériaux issus de la construction et de la démolition.",
+    "CIRKON connecte les acteurs du BTP pour anticiper, valoriser et tracer les matériaux issus de la construction et de la démolition.",
 };
 
 export const viewport: Viewport = { themeColor: "#202b2b" };

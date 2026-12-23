@@ -9,7 +9,7 @@ const STATIONS = [
 ];
 
 function Code() {
-  const { modules } = QRCode.create("SYMBIOSE", { errorCorrectionLevel: "M" });
+  const { modules } = QRCode.create("CIRKON", { errorCorrectionLevel: "M" });
   let path = "";
   for (let row = 0; row < modules.size; row++) {
     for (let column = 0; column < modules.size; column++) {

@@ -97,7 +97,7 @@ async function Detail({ params, role }: { params: Promise<{ id: string }>; role:
       <header className="grid items-end gap-x-10 gap-y-6 sm:grid-cols-[1fr_20rem]">
         <div>
           <p className="text-sm text-muted">
-            {handed && <span className="hidden print:inline">SYMBIOSE, preuve de remise · </span>}
+            {handed && <span className="hidden print:inline">CIRKON, preuve de remise · </span>}
             Lot n° <span className="font-mono">{lot.id}</span>
           </p>
           <h1 className="mt-2 text-4xl font-medium tracking-tight sm:text-5xl">

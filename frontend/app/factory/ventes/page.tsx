@@ -7,7 +7,7 @@ import type { Lot } from "@/lib/lots";
 import { read } from "@/lib/session";
 import { RecycledForm } from "./recycled-form";
 
-export const metadata: Metadata = { title: "Mes ventes | SYMBIOSE" };
+export const metadata: Metadata = { title: "Mes ventes | CIRKON" };
 
 async function Sales() {
   const [lots, materials] = await Promise.all([

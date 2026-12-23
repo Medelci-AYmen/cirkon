@@ -1,4 +1,4 @@
-# SYMBIOSE: product context
+# CIRKON: product context
 
 Source: the creative brief and the working application. Lines marked *(assumed)* were inferred and should be corrected if wrong.
 

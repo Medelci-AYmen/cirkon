@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Estimator } from "@/app/estimator";
 import { PageHeader } from "@/app/ui";
 
-export const metadata: Metadata = { title: "Estimation IA | SYMBIOSE" };
+export const metadata: Metadata = { title: "Estimation IA | CIRKON" };
 
 export default function EstimationPage() {
   return (

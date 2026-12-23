@@ -8,7 +8,7 @@ import { Empty, PageHeader } from "@/app/ui";
 import { type Lot, tonnes, trips, type Truck } from "@/lib/lots";
 import { read } from "@/lib/session";
 
-export const metadata: Metadata = { title: "Collectes disponibles | SYMBIOSE" };
+export const metadata: Metadata = { title: "Collectes disponibles | CIRKON" };
 
 async function Pickups() {
   const [lots, trucks] = await Promise.all([

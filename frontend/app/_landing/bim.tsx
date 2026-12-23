@@ -39,7 +39,7 @@ export function Bim() {
           3&nbsp;218,5&nbsp;t
         </p>
         <p className="mt-4 max-w-[62ch] text-on-dark-muted">
-          Résultat calculé par SYMBIOSE sur ce modèle d’exemple. 47&nbsp;% du volume a été identifié
+          Résultat calculé par CIRKON sur ce modèle d’exemple. 47&nbsp;% du volume a été identifié
           sans aide, le reste est à vérifier et n’est pas compté ici. C’est une estimation : la pesée
           à l’arrivée donne le poids réel.
         </p>

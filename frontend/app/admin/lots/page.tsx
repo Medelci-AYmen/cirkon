@@ -6,7 +6,7 @@ import { Empty, PageHeader } from "@/app/ui";
 import type { Lot } from "@/lib/lots";
 import { read } from "@/lib/session";
 
-export const metadata: Metadata = { title: "Lots et missions | SYMBIOSE" };
+export const metadata: Metadata = { title: "Lots et missions | CIRKON" };
 
 async function AllLots() {
   const lots = (await read<Lot[]>("/lots/all")) ?? [];

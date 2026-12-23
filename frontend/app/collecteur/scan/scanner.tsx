@@ -81,7 +81,7 @@ export function Scanner() {
     } catch {
       // Image illisible : même message qu'une photo sans QR code.
     }
-    setError("Aucun QR code SYMBIOSE lu sur cette photo. Rapprochez-vous et réessayez.");
+    setError("Aucun QR code CIRKON lu sur cette photo. Rapprochez-vous et réessayez.");
   }
 
   function submit(event: FormEvent<HTMLFormElement>) {

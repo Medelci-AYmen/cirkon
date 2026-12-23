@@ -1,4 +1,4 @@
-# ZERO WASTE : backend de la plateforme
+# CIRKON : backend de la plateforme
 
 API FastAPI des comptes, des chantiers, des lots, des négociations, des QR codes, des camions et des statistiques (sprints 1 à 7). Elle est séparée du service IA, qui reste dans `ai/`.
 

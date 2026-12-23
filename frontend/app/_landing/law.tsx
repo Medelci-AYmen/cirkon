@@ -65,7 +65,7 @@ export function Law() {
           <div>
             <div aria-hidden className="hidden gap-10 border-b border-foreground pb-3 text-sm font-medium md:grid md:grid-cols-[1.25fr_1fr]">
               <p>Ce que dit la loi (article 2)</p>
-              <p>Ce que fait SYMBIOSE</p>
+              <p>Ce que fait CIRKON</p>
             </div>
             <ol className="max-md:border-t max-md:border-foreground">
               {PRINCIPLES.map(([quote, answer]) => (
@@ -77,14 +77,14 @@ export function Law() {
                     </blockquote>
                   </div>
                   <div className="self-start max-md:border-l-2 max-md:border-copper max-md:pl-4">
-                    <p className="mb-1 text-sm font-medium md:sr-only">Ce que fait SYMBIOSE</p>
+                    <p className="mb-1 text-sm font-medium md:sr-only">Ce que fait CIRKON</p>
                     <p className="max-w-[48ch] text-muted">{answer}</p>
                   </div>
                 </li>
               ))}
             </ol>
             <p className="mt-7 max-w-[68ch] text-sm text-muted">
-              SYMBIOSE est un outil de travail. Il ne garantit pas la conformité d’un chantier et ne
+              CIRKON est un outil de travail. Il ne garantit pas la conformité d’un chantier et ne
               remplace aucune démarche, autorisation ou déclaration officielle. Le texte publié au
               Journal officiel fait foi.
             </p>

@@ -4,7 +4,7 @@ import { Suspense } from "react";
 import { getUser } from "@/lib/session";
 import { LoadingText } from "../loading-text";
 
-export const metadata: Metadata = { title: "Mon espace | SYMBIOSE", robots: { index: false } };
+export const metadata: Metadata = { title: "Mon espace | CIRKON", robots: { index: false } };
 
 async function GoToSpace(): Promise<never> {
   const user = await getUser();

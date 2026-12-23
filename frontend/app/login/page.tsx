@@ -3,7 +3,7 @@ import { Brand } from "../brand";
 import { CoreSample } from "./core-sample";
 import { LoginForm } from "./login-form";
 
-export const metadata: Metadata = { title: "Connexion | SYMBIOSE" };
+export const metadata: Metadata = { title: "Connexion | CIRKON" };
 
 export default function LoginPage() {
   return (

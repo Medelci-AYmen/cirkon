@@ -15,14 +15,14 @@ import { Marketplace } from "./_landing/marketplace";
 import { Traceability } from "./_landing/traceability";
 import "./_landing/landing.css";
 
-const title = "SYMBIOSE | Les matériaux du BTP ont une seconde vie";
+const title = "CIRKON | Les matériaux du BTP ont une seconde vie";
 const description =
   "Estimez les déchets d’un bâtiment depuis son modèle BIM, trouvez un acheteur et suivez chaque chargement jusqu’à la pesée. Plateforme algérienne d’économie circulaire du BTP.";
 
 export const metadata: Metadata = {
   title,
   description,
-  openGraph: { title, description, type: "website", locale: "fr_DZ", siteName: "SYMBIOSE" },
+  openGraph: { title, description, type: "website", locale: "fr_DZ", siteName: "CIRKON" },
 };
 
 const ACCOUNT = "btn btn-secondary btn-sm whitespace-nowrap";

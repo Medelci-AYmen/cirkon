@@ -1,4 +1,4 @@
-# ZERO WASTE — module IA de prédiction
+# CIRKON — module IA de prédiction
 
 Prototype Python indépendant pour estimer, à partir des caractéristiques d’éléments BIM, une masse potentielle de déchets de démolition en tonnes. Le service ne contient que l’inférence IA et n’implémente ni comptes, ni base de données, ni fonctions métier du site.
 

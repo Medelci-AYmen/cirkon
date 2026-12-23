@@ -35,7 +35,7 @@ export function Hero() {
           ))}
         </h1>
         <p className="mt-6 max-w-[42ch] text-pretty sm:text-lg lg:mt-8 lg:max-w-[36ch] xl:max-w-[42ch]">
-          SYMBIOSE connecte les acteurs du BTP pour anticiper, valoriser et tracer les matériaux
+          CIRKON connecte les acteurs du BTP pour anticiper, valoriser et tracer les matériaux
           issus de la construction et de la démolition.
         </p>
         <div className="mt-7 flex flex-wrap gap-3 lg:mt-9">

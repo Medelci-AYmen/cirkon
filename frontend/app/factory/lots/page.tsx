@@ -4,7 +4,7 @@ import { LoadingText } from "@/app/loading-text";
 import { Market } from "@/app/market";
 import { PageHeader } from "@/app/ui";
 
-export const metadata: Metadata = { title: "Lots disponibles | SYMBIOSE" };
+export const metadata: Metadata = { title: "Lots disponibles | CIRKON" };
 
 export default function AvailableLotsPage({ searchParams }: PageProps<"/factory/lots">) {
   return (

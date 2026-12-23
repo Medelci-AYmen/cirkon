@@ -1,18 +1,18 @@
-# SYMBIOSE: design system
+# CIRKON: design system
 
 Direction: **Architectural Industrial**. How it was chosen: [design/concepts/README.md](design/concepts/README.md).
 Tokens live in `frontend/app/globals.css`; shared components in `frontend/app/`.
 
 ## 1. Identity and principles
 
-The signature is **the core sample** ("la carotte"). A geologist reads the ground from a drilled core; SYMBIOSE reads a building the same way.
+The signature is **the core sample** ("la carotte"). A geologist reads the ground from a drilled core; CIRKON reads a building the same way.
 
 1. **Material first.** Large scale: a rendered sample. Small scale: an architectural section hatch. Never a decorative icon in their place.
 2. **Rules, not boxes.** Sections are separated by a 1px basalt rule. Limestone fills are for forms, market cards and the QR panel.
 3. **Every mark means something.** A layer's width is a weight; a status square's level is a step.
 4. **Copper is for action.** Copper marks what to press, what is yours, or how much is done.
 
-**Mark:** two interlocking pieces, like a half-lap joint; the gap draws an S. One colour only. Source: `brand.tsx`, `icon.svg`. Keep one bar-width of clear space; minimum 16px.
+**Mark:** a square C around its core sample: the material stays in the loop. One colour only. Source: `brand.tsx`, `icon.svg`. Keep one bar-width of clear space; minimum 16px.
 
 ## 2. Colour
 

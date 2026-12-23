@@ -8,7 +8,7 @@ import { PageHeader } from "@/app/ui";
 import { type LotRequest, obtained } from "@/lib/lots";
 import { read } from "@/lib/session";
 
-export const metadata: Metadata = { title: "Achats | SYMBIOSE" };
+export const metadata: Metadata = { title: "Achats | CIRKON" };
 
 async function Purchases() {
   const lots = obtained((await read<LotRequest[]>("/requests")) ?? []);

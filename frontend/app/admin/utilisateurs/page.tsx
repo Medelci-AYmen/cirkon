@@ -6,7 +6,7 @@ import { ROLES, type User } from "@/lib/roles";
 import { read, requireRole } from "@/lib/session";
 import { ActiveToggle } from "./active-toggle";
 
-export const metadata: Metadata = { title: "Utilisateurs | SYMBIOSE" };
+export const metadata: Metadata = { title: "Utilisateurs | CIRKON" };
 
 async function UserTable() {
   const admin = await requireRole("admin");

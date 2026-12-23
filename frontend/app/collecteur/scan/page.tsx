@@ -11,7 +11,7 @@ import { read } from "@/lib/session";
 import { LoadForm } from "./load-form";
 import { Scanner } from "./scanner";
 
-export const metadata: Metadata = { title: "Scanner un QR code | SYMBIOSE" };
+export const metadata: Metadata = { title: "Scanner un QR code | CIRKON" };
 
 type Props = PageProps<"/collecteur/scan">;
 

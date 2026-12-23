@@ -1,10 +1,10 @@
-# ZERO WASTE : estimation des déchets de démolition à partir d’un modèle BIM
+# CIRKON : estimation des déchets de démolition à partir d’un modèle BIM
 
 **Rapport technique du module IA**
 
 | | |
 |---|---|
-| Projet | ZERO WASTE, plateforme d’économie circulaire pour la construction en Algérie |
+| Projet | CIRKON, plateforme d’économie circulaire pour la construction en Algérie |
 | Auteur(s) | *à compléter* |
 | Date | 22 décembre 2026 |
 | Version du modèle | 2.0.0 (facteurs par matériau) |

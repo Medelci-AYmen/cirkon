@@ -102,5 +102,5 @@ def export_weighings(_: Admin, db: Db) -> Response:
         # Le BOM permet à Excel de lire correctement les accents.
         content=file.getvalue().encode("utf-8-sig"),
         media_type="text/csv; charset=utf-8",
-        headers={"Content-Disposition": 'attachment; filename="pesees_symbiose.csv"'},
+        headers={"Content-Disposition": 'attachment; filename="pesees_cirkon.csv"'},
     )

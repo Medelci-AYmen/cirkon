@@ -8,7 +8,7 @@ import { Bar, ButtonLink, Empty, PageHeader } from "@/app/ui";
 import { percent, type Project, PROJECT_STATUS, sumBy, tonnes } from "@/lib/lots";
 import { read } from "@/lib/session";
 
-export const metadata: Metadata = { title: "Mes chantiers | SYMBIOSE" };
+export const metadata: Metadata = { title: "Mes chantiers | CIRKON" };
 
 async function ProjectList() {
   const projects = (await read<Project[]>("/projects")) ?? [];

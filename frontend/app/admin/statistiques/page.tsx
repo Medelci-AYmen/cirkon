@@ -7,7 +7,7 @@ import { Bar, PageHeader, Panel, StatTiles } from "@/app/ui";
 import { count, dinars, gap, LOT_KINDS, type LotKind, sumBy, tonnes } from "@/lib/lots";
 import { read } from "@/lib/session";
 
-export const metadata: Metadata = { title: "Statistiques | SYMBIOSE" };
+export const metadata: Metadata = { title: "Statistiques | CIRKON" };
 
 type MaterialStats = {
   code: string;

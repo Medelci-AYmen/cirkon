@@ -7,7 +7,7 @@ import { ButtonLink, Empty, PageHeader } from "@/app/ui";
 import { dinars, type Lot, type LotRequest, obtained, tonnes, trips, type Truck } from "@/lib/lots";
 import { read } from "@/lib/session";
 
-export const metadata: Metadata = { title: "Mes missions | SYMBIOSE" };
+export const metadata: Metadata = { title: "Mes missions | CIRKON" };
 
 const GROUPS: Groups = [
   ["À charger", ["collecte_acceptee"]],

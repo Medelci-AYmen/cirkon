@@ -3,7 +3,7 @@
 import { Check } from "lucide-react";
 import { useEffect, useState } from "react";
 
-const EVENT = "symbiose:toast";
+const EVENT = "cirkon:toast";
 
 /** Confirme une action réussie. L'élément modifié a parfois déjà disparu de la page. */
 export function notify(message: string) {
