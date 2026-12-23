@@ -2,6 +2,7 @@
 
 from fastapi import FastAPI
 
+from app.ifc_routes import router as ifc_router
 from app.routes import router
 
 app = FastAPI(
@@ -10,3 +11,4 @@ app = FastAPI(
     version="0.1.0",
 )
 app.include_router(router)
+app.include_router(ifc_router)

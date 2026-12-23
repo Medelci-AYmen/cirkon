@@ -1,0 +1,34 @@
+{
+  "model_name": "SIMULATED building waste model (Random Forest)",
+  "model_version": "0.1.0-simulated",
+  "data_origin": "SIMULATED",
+  "source": "Cha et al. 2017, doi:10.3390/ijerph14101216, tableaux 1 et 3",
+  "assumptions": {
+    "rate_sigma": 0.2,
+    "area_sigma": 0.4,
+    "seed": 42
+  },
+  "buildings": 1200,
+  "gfa_range_m2": [
+    20.7,
+    805.5
+  ],
+  "warning": "Scores calculés sur des données simulées : ils ne mesurent pas une précision réelle.",
+  "comparison": {
+    "Moyenne par type (sans ML)": {
+      "mae_total_kg_m2": 114.26019223072241,
+      "mape_total_pct": 9.648157876069222,
+      "mae_per_material_kg_m2": 20.959820438643877
+    },
+    "Ridge": {
+      "mae_total_kg_m2": 120.4931086547631,
+      "mape_total_pct": 10.43890715460751,
+      "mae_per_material_kg_m2": 26.84276027347674
+    },
+    "Random Forest": {
+      "mae_total_kg_m2": 115.14505743472566,
+      "mape_total_pct": 9.726483243929252,
+      "mae_per_material_kg_m2": 21.322666243222997
+    }
+  }
+}

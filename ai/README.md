@@ -6,6 +6,31 @@ Prototype Python indépendant pour estimer, à partir des caractéristiques d’
 
 La cible `Target_Synthetic_DemolitionWasteMass_t` est synthétique : elle a été générée à partir de la masse BIM et de facteurs de déchets supposés. Les données ne contiennent pas de mesures de déchets réellement collectés ou pesés. Toutes les lignes proviennent d’un seul bâtiment. Les scores mesurent la reproduction de cette cible synthétique sur les splits fournis et ne prouvent pas une généralisation à d’autres bâtiments. Le modèle est donc un prototype expérimental, pas une estimation terrain validée.
 
+## Démo : du fichier IFC aux déchets par matériau
+
+Depuis la racine du dépôt, dans deux terminaux :
+
+```powershell
+conda activate zerowaste
+cd ai
+python -m uvicorn app.main:app --port 8000
+```
+
+```powershell
+cd frontend
+npm run dev
+```
+
+Ouvrir <http://localhost:3000>. Pour recréer l’environnement : `conda create -n zerowaste python=3.11`, puis `pip install -r requirements.txt`. Le site appelle le service à l’adresse `AI_SERVICE_URL` (par défaut `http://127.0.0.1:8000`).
+
+- **Calcul principal (v2.0.0)** : volume IFC × densité × facteur du matériau. Les facteurs béton, acier, aluminium et verre viennent de `train.csv` (cible synthétique); les autres valent 1, hypothèse de Cha et al. 2017. Il remplace la régression linéaire dans `/predict`, `/predict/batch` et `/predict/file`. Les anciens artefacts et les sections ci-dessous restent comme historique.
+- **Volumes incertains** : un nom inconnu, un matériau absent, une répartition inconnue ou un métal dessiné comme un bloc plein ne sont pas comptés. Ils sont listés dans `unresolved`, et l’utilisateur choisit le matériau.
+- **Modèle ML simulé** : Random Forest entraîné sur `data/simulated/SIMULATED_buildings.csv`, généré à partir des moyennes de Cha et al. 2017 et d’une dispersion choisie par nous. Il n’entre jamais dans le total. Le site ne l’affiche pas; il reste disponible dans l’API avec `building_type`.
+
+`POST /predict/ifc` (multipart) : `file` (.ifc, 100 Mo maximum) et, en option, `material_overrides` (JSON `{"Solid":"CONCRETE"}`, ou `IGNORE` pour ne pas compter), `gross_floor_area_m2`, `building_type`. `GET /materials` liste les codes acceptés. Le service n’a pas d’authentification : ne pas l’exposer directement sur Internet.
+
+Pour recalculer les modèles : `python -m training.train_factor_model` et `python -m training.train_simulated_model`.
+
 ## Structure
 
 ```text

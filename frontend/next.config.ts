@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Permet d'ouvrir le site depuis un téléphone du même réseau pendant le développement.
+  allowedDevOrigins: ["192.168.*.*", "172.*.*.*", "10.*.*.*"],
   experimental: {
     agentFeedback: true,
   },

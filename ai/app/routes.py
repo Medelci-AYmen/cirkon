@@ -41,13 +41,11 @@ def health():
 
 @router.get("/model/info")
 def model_info():
-    metadata_path = Path(__file__).resolve().parents[1] / "artifacts" / "model_metadata.json"
-    artifacts = Path(__file__).resolve().parents[1] / "artifacts"
-    metrics_path = artifacts / "final_metrics.json"
-    if not metrics_path.exists():
-        metrics_path = artifacts / "metrics.json"
-    metadata = json.loads(metadata_path.read_text(encoding="utf-8")) if metadata_path.exists() else {}
-    metrics = json.loads(metrics_path.read_text(encoding="utf-8")) if metrics_path.exists() else {}
+    metadata = load_metadata()
+    metrics = metadata.get("validation_metrics")
+    if metrics is None:
+        metrics_path = Path(__file__).resolve().parents[1] / "artifacts" / "final_metrics.json"
+        metrics = json.loads(metrics_path.read_text(encoding="utf-8")) if metrics_path.exists() else {}
     return {
         "name": metadata.get("model_name", "ZERO WASTE experimental waste prediction model"),
         "algorithm": metadata.get("algorithm", "not trained"),

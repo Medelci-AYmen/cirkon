@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "model_name": "ZERO WASTE material factor model",
+    "model_version": "2.0.0",
+    "algorithm": "MaterialMeanFactor",
+    "selected_candidate": "Facteur moyen par matériau",
+    "parameters": {
+      "min_rows": 30
+    },
+    "features": [
+      "BIM_EstimatedMass_t",
+      "WasteFraction"
+    ],
+    "training_rows": 2863,
+    "training_mass_min_t": 0.00157,
+    "training_mass_max_t": 1583.346,
+    "scientific_warning": "Prototype : facteurs issus d’une cible synthétique d’un seul bâtiment BIM; aucune validation sur des déchets pesés ni sur d’autres bâtiments.",
+    "validation_metrics": {
+      "mae": 0.29514091689779093,
+      "rmse": 2.7198437431663796,
+      "r2": 0.9997959930884416,
+      "rows": 613,
+      "zero_predictions": 0
+    }
+  },
+  "factors": {
+    "Aluminium": {
+      "factor": 0.9420671357402016,
+      "rows": 468
+    },
+    "Glass": {
+      "factor": 0.9206979840311786,
+      "rows": 34
+    },
+    "ReinforcedConcrete": {
+      "factor": 0.9748230143526808,
+      "rows": 732
+    },
+    "ResinScreed": {
+      "factor": 0.9595109980969848,
+      "rows": 87
+    },
+    "StainlessSteel": {
+      "factor": 0.9409791180799004,
+      "rows": 863
+    },
+    "Steel": {
+      "factor": 0.9395754939111457,
+      "rows": 670
+    }
+  }
+}
