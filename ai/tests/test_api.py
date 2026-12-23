@@ -64,7 +64,7 @@ def test_predict_one_with_saved_model():
     assert response.status_code == 200
     assert response.json()["predicted_waste_mass_t"] == pytest.approx(expected)
     assert response.json()["model_name"]
-    assert response.json()["model_version"] == "1.0.0"
+    assert response.json()["model_version"] == "2.0.0"
     assert "synthetic" in response.json()["warning"].lower() or "synth" in response.json()["warning"].lower()
 
 

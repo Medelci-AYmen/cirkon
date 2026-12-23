@@ -1,0 +1,152 @@
+/* Page d'accueil. Les animations suivent le défilement en CSS : sans prise en charge, tout est visible. */
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.landing) {
+    scroll-behavior: smooth;
+  }
+}
+
+.landing section[id] {
+  scroll-margin-top: 4rem;
+}
+
+.landing .title {
+  font-family: var(--font-space-grotesk), Arial, sans-serif;
+  font-size: clamp(2.25rem, 5vw, 4.75rem);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 4.7vw, 5.75rem);
+  font-weight: 500;
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+}
+
+/* Boucle des acteurs : la matière circule dans le sens des flèches. */
+.flow {
+  stroke-dasharray: 3 13;
+  stroke-linecap: butt;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .flow {
+    animation: flow 1.4s linear infinite;
+  }
+
+  .hero-line {
+    animation: hero-line 900ms var(--ease) backwards;
+    animation-delay: calc(var(--i) * 90ms + 120ms);
+  }
+
+  .hero-image {
+    animation: hero-image 1.8s var(--ease) backwards;
+  }
+
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+
+    .drift {
+      animation: drift linear both;
+      animation-timeline: view();
+    }
+
+    .route-fill {
+      animation: route linear both;
+      animation-timeline: view();
+      animation-range: entry 80% cover 60%;
+    }
+
+    .grow {
+      animation: grow linear both;
+      animation-timeline: view();
+      animation-range: entry 20% cover 35%;
+    }
+  }
+}
+
+@keyframes flow {
+  to {
+    stroke-dashoffset: -16;
+  }
+}
+
+@keyframes hero-line {
+  from {
+    clip-path: inset(0 0 100% 0);
+    transform: translateY(0.5em);
+  }
+  to {
+    clip-path: inset(-10% -10% -15% 0);
+  }
+}
+
+@keyframes hero-image {
+  from {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0.15;
+    transform: translateY(2.5rem);
+  }
+}
+
+@keyframes drift {
+  from {
+    transform: scale(1.12) translateY(-3%);
+  }
+  to {
+    transform: scale(1.12) translateY(3%);
+  }
+}
+
+@keyframes route {
+  from {
+    transform: scale(var(--from, 0 1));
+  }
+}
+
+@keyframes grow {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+/* Étiquettes de la maquette : une ligne part du niveau et finit sur le texte. */
+@media (min-width: 1024px) {
+  .bim-label {
+    position: absolute;
+    top: var(--y, 0);
+    left: calc(var(--x, 0px) + 0.75rem);
+    right: 3rem;
+    display: flex;
+    align-items: center;
+    opacity: var(--shown, 0);
+    visibility: hidden;
+    transform: translateY(-50%);
+  }
+
+  .bim-label[style] {
+    visibility: visible;
+  }
+
+  .bim-label::before {
+    content: "";
+    height: 1px;
+    flex: 1;
+    background: var(--clay);
+  }
+
+  .bim-label > button {
+    flex: none;
+  }
+}
